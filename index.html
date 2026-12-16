@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bambang Herlambang — IT Engineer | AI • Data Science • Cybersecurity • Web &amp; Software</title>
+  <meta name="description" content="Portfolio of Bambang Herlambang — IT Engineer specializing in AI, Data Science, Cybersecurity, and Web & Software Engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Bambang<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#focus">Focus</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <a href="https://github.com/Bambang-code" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+          GitHub ↗
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Open to Internships · AI • Data Science • Cybersecurity • Web &amp; Software
+          </div>
+          <h1>
+            Building reliable <span class="gradient-text">web systems</span> &amp;
+            <span class="gradient-text">data-driven AI</span> solutions.
+          </h1>
+          <p class="hero-lead">
+            Hi, I'm <strong>Bambang Herlambang</strong> — an Informatics student passionate about
+            backend web services, automated software testing, machine learning, web mining, and
+            digital image processing. I turn coursework and research into clean, testable software.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick Profile Overview">
+          <div class="code-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="code-title">profile.json</span>
+          </div>
+          <pre class="code-body"><code>{
+  <span class="k">"name"</span>: <span class="s">"Bambang Herlambang"</span>,
+  <span class="k">"role"</span>: <span class="s">"IT Engineer"</span>,
+  <span class="k">"focus"</span>: [
+    <span class="s">"AI &amp; Data Science"</span>,
+    <span class="s">"Cybersecurity"</span>,
+    <span class="s">"Web &amp; Software Engineering"</span>
+  ],
+  <span class="k">"coreStack"</span>: [
+    <span class="s">"Python"</span>, <span class="s">"JavaScript"</span>,
+    <span class="s">"Node.js"</span>, <span class="s">"React"</span>,
+    <span class="s">"PostgreSQL"</span>, <span class="s">"Docker"</span>
+  ],
+  <span class="k">"status"</span>: <span class="s">"Ready to collaborate"</span>
+}</code></pre>
+        </aside>
+      </div>
+
+      <!-- Domain Highlights -->
+      <div class="container stats-strip">
+        <div class="stat-item">
+          <span class="stat-label">Web &amp; Backend</span>
+          <strong class="stat-value">REST · GraphQL · Microservices</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">AI &amp; Data Science</span>
+          <strong class="stat-value">NLP · ABSA · Forecasting</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Quality Assurance</span>
+          <strong class="stat-value">PyTest · JUnit · k6 · CI/CD</strong>
+        </div>
+        <div class="stat-item">
+          <span class="stat-label">Computer Vision</span>
+          <strong class="stat-value">OpenCV · GLCM · Filtering</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2>Featured Projects</h2>
+            <p class="section-sub">
+              Click any project card to view its case study breakdown (problem, architecture, and key outcomes).
+            </p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Software &amp; Web</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; Data Science</button>
+            <button class="filter-btn" data-filter="qa" role="tab" aria-selected="false">QA &amp; Testing</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2>Technical Stack</h2>
+            <p class="section-sub">Tools and technologies I actively use across backend systems, AI/data workflows, and QA automation.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>Software &amp; Web Engineering</h3>
+            <p>Designing contract-first APIs, modular microservices, and responsive frontends.</p>
+            <div class="tag-list">
+              <span>JavaScript</span><span>Node.js</span><span>React</span><span>Vite</span>
+              <span>REST / OpenAPI</span><span>GraphQL</span><span>SOAP</span><span>Dart / Flutter</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3>AI, Data Science &amp; Vision</h3>
+            <p>End-to-end pipelines from web scraping and feature engineering to model evaluation.</p>
+            <div class="tag-list">
+              <span>Python</span><span>Jupyter</span><span>Scikit-learn</span><span>NLP / ABSA</span>
+              <span>Topic Modeling</span><span>Time-Series Features</span><span>OpenCV</span><span>GLCM</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">🛡️</div>
+            <h3>Quality Assurance &amp; DevOps</h3>
+            <p>Ensuring reliability with automated unit, integration, white-box, and performance tests.</p>
+            <div class="tag-list">
+              <span>PyTest</span><span>JUnit</span><span>k6 Load Testing</span><span>Postman</span>
+              <span>GitHub Actions</span><span>Docker Compose</span><span>API Gateway</span><span>Git</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>Data, Systems &amp; UI/UX</h3>
+            <p>Structured database modeling, hardware/IoT integration, and user-centered prototyping.</p>
+            <div class="tag-list">
+              <span>PostgreSQL</span><span>Neon Serverless</span><span>SQL</span><span>ERD Design</span>
+              <span>C++ / IoT</span><span>Tailwind CSS</span><span>SDLC / SRS</span><span>UAT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic & Engineering Focus -->
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2>Engineering &amp; Research Highlights</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-badge">Web Service &amp; Testing</span>
+            <h3>Cross-Course Microservices &amp; QA Delivery</h3>
+            <p>
+              Collaborated on the <strong>UMKM Marketplace</strong> architecture featuring an API Gateway,
+              modular services, Docker Compose deployment, security review, k6 baseline load testing, and
+              automated QA suites.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-badge">AI &amp; Web Mining</span>
+            <h3>Indonesian News Topic Growth Forecasting &amp; ABSA</h3>
+            <p>
+              Built end-to-end text scraping, preprocessing, semantic + temporal feature extraction,
+              and Aspect-Based Sentiment Analysis (ABSA) pipelines for applied research and journal writing.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-badge">Software Engineering</span>
+            <h3>Full-Lifecycle Product Delivery (EventKu &amp; Kilap)</h3>
+            <p>
+              Delivered complete software artifacts from Project Charter, SRS, Product Backlog, and ERD
+              to UI/UX prototypes, full-stack implementation, and User Acceptance Testing (UAT).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <p class="eyebrow">Let's Connect</p>
+            <h2>Open for Internships &amp; Collaborations</h2>
+            <p class="section-sub">
+              Looking for an intern or collaborator in Software Engineering, Web Development, AI, or Data Science?
+              Reach out via GitHub or email.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a href="https://github.com/Bambang-code" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              GitHub ↗
+            </a>
+            <a href="https://www.linkedin.com/in/bambangh/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              LinkedIn ↗
+            </a>
+            <a href="mailto:bambangherlambangk@gmail.com" class="btn btn-secondary">
+              Email Me
+            </a>
+            <button id="copyEmailBtn" type="button" class="btn btn-secondary" data-email="bambangherlambangk@gmail.com">
+              Copy Email
+            </button>
+          </div>
+          <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Bambang Herlambang. Built with clean HTML, CSS &amp; JS.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="projectModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="modalCategory" class="modal-category"></span>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button id="closeModal" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="modalSummary" class="modal-summary"></p>
+
+        <div class="modal-section">
+          <h4>Problem &amp; Goal</h4>
+          <p id="modalProblem"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Architecture &amp; Approach</h4>
+          <p id="modalApproach"></p>
+        </div>
+
+        <div class="modal-section">
+          <h4>Key Highlights</h4>
+          <ul id="modalHighlights"></ul>
+        </div>
+
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div id="modalTags" class="tag-list"></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a id="modalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Repository ↗</a>
+        <button id="closeModalFooter" type="button" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
